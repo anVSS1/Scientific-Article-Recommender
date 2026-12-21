@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-6187-3120"
 repository-code: "https://github.com/anVSS1/Scientific-Article-Recommender"
 url: "https://github.com/anVSS1/Scientific-Article-Recommender"
+doi: "10.5281/zenodo.25467149"
 abstract: "Hybrid scientific paper recommendation system combining SciBERT embeddings, Neo4j knowledge graphs, ontology hierarchies, and OpenAlex metadata."
 keywords:
   - recommender-system

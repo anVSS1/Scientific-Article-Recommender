@@ -6,6 +6,7 @@ A hybrid recommendation system for scientific papers that combines semantic embe
 ![Flask](https://img.shields.io/badge/flask-v2.3+-green.svg)
 ![Neo4j](https://img.shields.io/badge/neo4j-v5.14+-red.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467149.svg)](https://doi.org/10.5281/zenodo.25467149)
 
 ## 🌟 Features
 
@@ -320,6 +321,10 @@ pip install transformers torch
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Citation
+
+If you use this repository in your work, please cite it using the DOI [10.5281/zenodo.25467149](https://doi.org/10.5281/zenodo.25467149) or the metadata in [CITATION.cff](CITATION.cff).
 
 ## 🙏 Acknowledgments
 
