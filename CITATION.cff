@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: Scientific Article Recommender
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Anass
+    family-names: Ouzaouit
+    orcid: "https://orcid.org/0009-0003-6187-3120"
+repository-code: "https://github.com/anVSS1/Scientific-Article-Recommender"
+url: "https://github.com/anVSS1/Scientific-Article-Recommender"
+abstract: "Hybrid scientific paper recommendation system combining SciBERT embeddings, Neo4j knowledge graphs, ontology hierarchies, and OpenAlex metadata."
+keywords:
+  - recommender-system
+  - knowledge-graph
+  - neo4j
+  - scibert
+  - openalex
+license: MIT
+version: 1.0.0
+date-released: "2026-12-20"
